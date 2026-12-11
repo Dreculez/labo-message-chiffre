@@ -36,6 +36,17 @@ else {
     return shiftOne(letter);
 }
 }
+function rotate(letter, rot) {
+    let i = 0;
+
+    while (i < rot) {
+        letter = rotateOne(letter);
+
+        i = i + 1;
+    }
+
+    return letter;
+}
 function chiffrer() {
     let i = 0;
 
